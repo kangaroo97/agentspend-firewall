@@ -1,0 +1,13 @@
+{
+  "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+  "per_tx_cap": "1",
+  "daily_cap": "2",
+  "catalog": {
+    "basic": "0.05",
+    "pro": "0.10",
+    "report": "1.00",
+    "enterprise": "5.00"
+  },
+  "policy_fingerprint": "849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7",
+  "note": "Daemon-owned policy expectation. In deployment this file is owned by the signer OS user/container; the daemon refuses permits whose policy fingerprint, recipient, caps, or catalog differ from this file."
+}

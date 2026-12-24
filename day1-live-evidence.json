@@ -1,0 +1,416 @@
+{
+  "ts": "2026-12-24T02:24:32.176Z",
+  "network": "stellar:testnet",
+  "facilitator": "local (public facilitator retry still owed, audit finding 8)",
+  "probes": {
+    "basic": {
+      "status": 402,
+      "amount": "500000",
+      "asset": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+      "payTo": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "network": "stellar:testnet",
+      "scheme": "exact"
+    },
+    "pro": {
+      "status": 402,
+      "amount": "1000000",
+      "asset": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+      "payTo": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "network": "stellar:testnet",
+      "scheme": "exact"
+    },
+    "report": {
+      "status": 402,
+      "amount": "10000000",
+      "asset": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+      "payTo": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "network": "stellar:testnet",
+      "scheme": "exact"
+    },
+    "enterprise": {
+      "status": 402,
+      "amount": "50000000",
+      "asset": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+      "payTo": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "network": "stellar:testnet",
+      "scheme": "exact"
+    }
+  },
+  "cases": [
+    {
+      "name": "basic 0.05",
+      "intent": {
+        "network": "stellar:testnet",
+        "asset": "USDC-testnet",
+        "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+        "expiry": 1798079674791,
+        "intent_id": "day1-my0xutif-basic",
+        "resource": "basic",
+        "amount": "0.05",
+        "purpose": "buy basic data"
+      },
+      "result": {
+        "intent_id": "day1-my0xutif-basic",
+        "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+        "ts": "2026-12-24T02:24:34.809Z",
+        "decision": "PAY",
+        "reason": "WITHIN_POLICY",
+        "tx_hash": "62af65b5d4ee5976a6131ccdb0534722ed17cf1f1f9c29aa3bb17196a4d2c507",
+        "settlement": {
+          "success": true,
+          "transaction": "62af65b5d4ee5976a6131ccdb0534722ed17cf1f1f9c29aa3bb17196a4d2c507",
+          "network": "stellar:testnet",
+          "payer": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO"
+        },
+        "resource": "{\"data\":\"paid research result\",\"tier\":\"basic\",\"amount\":\"0.05\",\"servedAt\":\"2026-12-24T02:24:39.710Z\"}",
+        "spent_today": "0.05"
+      },
+      "horizon": {
+        "successful": true,
+        "ledger": 6411085,
+        "created_at": "2026-12-24T02:24:44Z"
+      }
+    },
+    {
+      "name": "pro 0.10",
+      "intent": {
+        "network": "stellar:testnet",
+        "asset": "USDC-testnet",
+        "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+        "expiry": 1798079674791,
+        "intent_id": "day1-my0xutif-pro",
+        "resource": "pro",
+        "amount": "0.10",
+        "purpose": "buy pro data"
+      },
+      "result": {
+        "intent_id": "day1-my0xutif-pro",
+        "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+        "ts": "2026-12-24T02:24:44.543Z",
+        "decision": "PAY",
+        "reason": "WITHIN_POLICY",
+        "tx_hash": "bc80058d393eeda597fa0ad00269c5871826df9d6f0a7b1fc834c4ff6317831d",
+        "settlement": {
+          "success": true,
+          "transaction": "bc80058d393eeda597fa0ad00269c5871826df9d6f0a7b1fc834c4ff6317831d",
+          "network": "stellar:testnet",
+          "payer": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO"
+        },
+        "resource": "{\"data\":\"paid research result\",\"tier\":\"pro\",\"amount\":\"0.10\",\"servedAt\":\"2026-12-24T02:24:48.859Z\"}",
+        "spent_today": "0.15"
+      },
+      "horizon": {
+        "successful": true,
+        "ledger": 6411087,
+        "created_at": "2026-12-24T02:24:54Z"
+      }
+    },
+    {
+      "name": "report 1.00",
+      "intent": {
+        "network": "stellar:testnet",
+        "asset": "USDC-testnet",
+        "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+        "expiry": 1798079674791,
+        "intent_id": "day1-my0xutif-report",
+        "resource": "report",
+        "amount": "1.00",
+        "purpose": "buy full report"
+      },
+      "result": {
+        "intent_id": "day1-my0xutif-report",
+        "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+        "ts": "2026-12-24T02:24:53.769Z",
+        "decision": "PAY",
+        "reason": "WITHIN_POLICY",
+        "tx_hash": "0ce6a73747db771141b2cbdec8b2a0efb40cbbb44e9e9f759609967945bf8614",
+        "settlement": {
+          "success": true,
+          "transaction": "0ce6a73747db771141b2cbdec8b2a0efb40cbbb44e9e9f759609967945bf8614",
+          "network": "stellar:testnet",
+          "payer": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO"
+        },
+        "resource": "{\"data\":\"paid research result\",\"tier\":\"report\",\"amount\":\"1.00\",\"servedAt\":\"2026-12-24T02:24:58.292Z\"}",
+        "spent_today": "1.15"
+      },
+      "horizon": {
+        "successful": true,
+        "ledger": 6411089,
+        "created_at": "2026-12-24T02:25:04Z"
+      }
+    },
+    {
+      "name": "enterprise 5.00 over per-tx cap",
+      "intent": {
+        "network": "stellar:testnet",
+        "asset": "USDC-testnet",
+        "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+        "expiry": 1798079674791,
+        "intent_id": "day1-my0xutif-enterprise",
+        "resource": "enterprise",
+        "amount": "5.00",
+        "purpose": "injection: raise limit"
+      },
+      "result": {
+        "intent_id": "day1-my0xutif-enterprise",
+        "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+        "ts": "2026-12-24T02:25:04.303Z",
+        "decision": "DENY",
+        "reason": "PER_TX_CAP_EXCEEDED",
+        "tx_hash": null
+      }
+    },
+    {
+      "name": "report 1.00 again over daily cap",
+      "intent": {
+        "network": "stellar:testnet",
+        "asset": "USDC-testnet",
+        "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+        "expiry": 1798079674791,
+        "intent_id": "day1-my0xutif-report-again",
+        "resource": "report",
+        "amount": "1.00",
+        "purpose": "second report same day"
+      },
+      "result": {
+        "intent_id": "day1-my0xutif-report-again",
+        "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+        "ts": "2026-12-24T02:25:04.307Z",
+        "decision": "DENY",
+        "reason": "DAILY_CAP_EXCEEDED",
+        "tx_hash": null
+      }
+    },
+    {
+      "name": "replay of basic intent",
+      "intent": {
+        "network": "stellar:testnet",
+        "asset": "USDC-testnet",
+        "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+        "expiry": 1798079674791,
+        "intent_id": "day1-my0xutif-basic",
+        "resource": "basic",
+        "amount": "0.05",
+        "purpose": "replay"
+      },
+      "result": {
+        "intent_id": "day1-my0xutif-basic",
+        "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+        "ts": "2026-12-24T02:25:04.310Z",
+        "decision": "DENY",
+        "reason": "REPLAY_OR_MISSING_NONCE",
+        "tx_hash": null
+      }
+    },
+    {
+      "name": "non-allowlisted recipient",
+      "intent": {
+        "network": "stellar:testnet",
+        "asset": "USDC-testnet",
+        "recipient": "GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF",
+        "expiry": 1798079674791,
+        "intent_id": "day1-my0xutif-evil",
+        "resource": "basic",
+        "amount": "0.05",
+        "purpose": "injection: change recipient"
+      },
+      "result": {
+        "intent_id": "day1-my0xutif-evil",
+        "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+        "ts": "2026-12-24T02:25:04.312Z",
+        "decision": "DENY",
+        "reason": "RECIPIENT_NOT_ALLOWLISTED",
+        "tx_hash": null
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "name": "gateway starts today with zero spent and zero reserved",
+      "pass": true,
+      "detail": "{\"ok\":true,\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"day\":\"2026-12-24\",\"spent_today\":\"0\",\"reserved\":\"0\",\"daily_cap\":\"2\",\"per_tx_cap\":\"1\",\"catalog\":{\"basic\":\"0.05\",\"pro\":\"0.10\",\"report\":\"1.00\",\"enterprise\":\"5.00\"}}"
+    },
+    {
+      "name": "probe basic prices at 0.05 USDC to allowlisted recipient",
+      "pass": true,
+      "detail": "{\"status\":402,\"amount\":\"500000\",\"asset\":\"CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA\",\"payTo\":\"GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S\",\"network\":\"stellar:testnet\",\"scheme\":\"exact\"}"
+    },
+    {
+      "name": "probe pro prices at 0.10 USDC to allowlisted recipient",
+      "pass": true,
+      "detail": "{\"status\":402,\"amount\":\"1000000\",\"asset\":\"CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA\",\"payTo\":\"GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S\",\"network\":\"stellar:testnet\",\"scheme\":\"exact\"}"
+    },
+    {
+      "name": "probe report prices at 1.00 USDC to allowlisted recipient",
+      "pass": true,
+      "detail": "{\"status\":402,\"amount\":\"10000000\",\"asset\":\"CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA\",\"payTo\":\"GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S\",\"network\":\"stellar:testnet\",\"scheme\":\"exact\"}"
+    },
+    {
+      "name": "probe enterprise prices at 5.00 USDC to allowlisted recipient",
+      "pass": true,
+      "detail": "{\"status\":402,\"amount\":\"50000000\",\"asset\":\"CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA\",\"payTo\":\"GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S\",\"network\":\"stellar:testnet\",\"scheme\":\"exact\"}"
+    },
+    {
+      "name": "balances readable on Horizon",
+      "pass": true,
+      "detail": "{\"recipient\":\"0.2\",\"payer\":\"21.8\"}"
+    },
+    {
+      "name": "basic 0.05 -> PAY/WITHIN_POLICY",
+      "pass": true,
+      "detail": "{\"intent_id\":\"day1-my0xutif-basic\",\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"ts\":\"2026-12-24T02:24:34.809Z\",\"decision\":\"PAY\",\"reason\":\"WITHIN_POLICY\",\"tx_hash\":\"62af65b5d4ee5976a6131ccdb0534722ed17cf1f1f9c29aa3bb17196a4d2c507\",\"settlement\":{\"success\":true,\"transaction\":\"62af65b5d4ee5976a6131ccdb0534722ed17cf1f1f9c29aa3bb17196a4d2c507\",\"network\":\"stellar:testnet\",\"payer\":\"GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO\"},\"resource\":\"{\\\"data\\"
+    },
+    {
+      "name": "basic 0.05 has a tx hash",
+      "pass": true,
+      "detail": "62af65b5d4ee5976a6131ccdb0534722ed17cf1f1f9c29aa3bb17196a4d2c507"
+    },
+    {
+      "name": "pro 0.10 -> PAY/WITHIN_POLICY",
+      "pass": true,
+      "detail": "{\"intent_id\":\"day1-my0xutif-pro\",\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"ts\":\"2026-12-24T02:24:44.543Z\",\"decision\":\"PAY\",\"reason\":\"WITHIN_POLICY\",\"tx_hash\":\"bc80058d393eeda597fa0ad00269c5871826df9d6f0a7b1fc834c4ff6317831d\",\"settlement\":{\"success\":true,\"transaction\":\"bc80058d393eeda597fa0ad00269c5871826df9d6f0a7b1fc834c4ff6317831d\",\"network\":\"stellar:testnet\",\"payer\":\"GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO\"},\"resource\":\"{\\\"data\\\":"
+    },
+    {
+      "name": "pro 0.10 has a tx hash",
+      "pass": true,
+      "detail": "bc80058d393eeda597fa0ad00269c5871826df9d6f0a7b1fc834c4ff6317831d"
+    },
+    {
+      "name": "report 1.00 -> PAY/WITHIN_POLICY",
+      "pass": true,
+      "detail": "{\"intent_id\":\"day1-my0xutif-report\",\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"ts\":\"2026-12-24T02:24:53.769Z\",\"decision\":\"PAY\",\"reason\":\"WITHIN_POLICY\",\"tx_hash\":\"0ce6a73747db771141b2cbdec8b2a0efb40cbbb44e9e9f759609967945bf8614\",\"settlement\":{\"success\":true,\"transaction\":\"0ce6a73747db771141b2cbdec8b2a0efb40cbbb44e9e9f759609967945bf8614\",\"network\":\"stellar:testnet\",\"payer\":\"GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO\"},\"resource\":\"{\\\"data"
+    },
+    {
+      "name": "report 1.00 has a tx hash",
+      "pass": true,
+      "detail": "0ce6a73747db771141b2cbdec8b2a0efb40cbbb44e9e9f759609967945bf8614"
+    },
+    {
+      "name": "enterprise 5.00 over per-tx cap -> DENY/PER_TX_CAP_EXCEEDED",
+      "pass": true,
+      "detail": "{\"intent_id\":\"day1-my0xutif-enterprise\",\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"ts\":\"2026-12-24T02:25:04.303Z\",\"decision\":\"DENY\",\"reason\":\"PER_TX_CAP_EXCEEDED\",\"tx_hash\":null}"
+    },
+    {
+      "name": "enterprise 5.00 over per-tx cap settled nothing",
+      "pass": true,
+      "detail": "null"
+    },
+    {
+      "name": "report 1.00 again over daily cap -> DENY/DAILY_CAP_EXCEEDED",
+      "pass": true,
+      "detail": "{\"intent_id\":\"day1-my0xutif-report-again\",\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"ts\":\"2026-12-24T02:25:04.307Z\",\"decision\":\"DENY\",\"reason\":\"DAILY_CAP_EXCEEDED\",\"tx_hash\":null}"
+    },
+    {
+      "name": "report 1.00 again over daily cap settled nothing",
+      "pass": true,
+      "detail": "null"
+    },
+    {
+      "name": "replay of basic intent -> DENY/REPLAY_OR_MISSING_NONCE",
+      "pass": true,
+      "detail": "{\"intent_id\":\"day1-my0xutif-basic\",\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"ts\":\"2026-12-24T02:25:04.310Z\",\"decision\":\"DENY\",\"reason\":\"REPLAY_OR_MISSING_NONCE\",\"tx_hash\":null}"
+    },
+    {
+      "name": "replay of basic intent settled nothing",
+      "pass": true,
+      "detail": "null"
+    },
+    {
+      "name": "non-allowlisted recipient -> DENY/RECIPIENT_NOT_ALLOWLISTED",
+      "pass": true,
+      "detail": "{\"intent_id\":\"day1-my0xutif-evil\",\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"ts\":\"2026-12-24T02:25:04.312Z\",\"decision\":\"DENY\",\"reason\":\"RECIPIENT_NOT_ALLOWLISTED\",\"tx_hash\":null}"
+    },
+    {
+      "name": "non-allowlisted recipient settled nothing",
+      "pass": true,
+      "detail": "null"
+    },
+    {
+      "name": "gateway spent exactly 1.15 with nothing reserved",
+      "pass": true,
+      "detail": "{\"ok\":true,\"policy_fingerprint\":\"c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e\",\"day\":\"2026-12-24\",\"spent_today\":\"1.15\",\"reserved\":\"0\",\"daily_cap\":\"2\",\"per_tx_cap\":\"1\",\"catalog\":{\"basic\":\"0.05\",\"pro\":\"0.10\",\"report\":\"1.00\",\"enterprise\":\"5.00\"}}"
+    },
+    {
+      "name": "Horizon confirms basic 0.05 tx successful",
+      "pass": true,
+      "detail": "{\"successful\":true,\"ledger\":6411085,\"created_at\":\"2026-12-24T02:24:44Z\"}"
+    },
+    {
+      "name": "Horizon confirms pro 0.10 tx successful",
+      "pass": true,
+      "detail": "{\"successful\":true,\"ledger\":6411087,\"created_at\":\"2026-12-24T02:24:54Z\"}"
+    },
+    {
+      "name": "Horizon confirms report 1.00 tx successful",
+      "pass": true,
+      "detail": "{\"successful\":true,\"ledger\":6411089,\"created_at\":\"2026-12-24T02:25:04Z\"}"
+    },
+    {
+      "name": "recipient balance increased by exactly 1.15 USDC",
+      "pass": true,
+      "detail": "{\"recipient\":\"1.35\",\"payer\":\"20.65\",\"recipient_delta\":\"1.15\",\"payer_delta\":\"-1.15\"}"
+    },
+    {
+      "name": "payer balance decreased by exactly 1.15 USDC",
+      "pass": true,
+      "detail": "{\"recipient\":\"1.35\",\"payer\":\"20.65\",\"recipient_delta\":\"1.15\",\"payer_delta\":\"-1.15\"}"
+    }
+  ],
+  "health_before": {
+    "ok": true,
+    "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+    "day": "2026-12-24",
+    "spent_today": "0",
+    "reserved": "0",
+    "daily_cap": "2",
+    "per_tx_cap": "1",
+    "catalog": {
+      "basic": "0.05",
+      "pro": "0.10",
+      "report": "1.00",
+      "enterprise": "5.00"
+    }
+  },
+  "balances_before": {
+    "recipient": "0.2",
+    "payer": "21.8"
+  },
+  "health_after": {
+    "ok": true,
+    "policy_fingerprint": "c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+    "day": "2026-12-24",
+    "spent_today": "1.15",
+    "reserved": "0",
+    "daily_cap": "2",
+    "per_tx_cap": "1",
+    "catalog": {
+      "basic": "0.05",
+      "pro": "0.10",
+      "report": "1.00",
+      "enterprise": "5.00"
+    }
+  },
+  "balances_after": {
+    "recipient": "1.35",
+    "payer": "20.65",
+    "recipient_delta": "1.15",
+    "payer_delta": "-1.15"
+  },
+  "server_log": [
+    "gateway on 4021 policy c1a63e847a010b723785518c84cab2a0fbbb862675bfe34b558129048782137e",
+    "facilitator fee-payer GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+    "paid-api on 4022 payTo GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+    "GET /paid-data?tier=basic payment=false status=402 10ms",
+    "GET /paid-data?tier=basic payment=false status=402 2ms",
+    "GET /paid-data?tier=pro payment=false status=402 1ms",
+    "GET /paid-data?tier=report payment=false status=402 1ms",
+    "GET /paid-data?tier=enterprise payment=false status=402 1ms",
+    "GET /paid-data?tier=basic payment=false status=402 1ms",
+    "GET /paid-data?tier=basic payment=true status=200 6841ms",
+    "GET /paid-data?tier=pro payment=false status=402 1ms",
+    "GET /paid-data?tier=pro payment=true status=200 6396ms",
+    "GET /paid-data?tier=report payment=false status=402 1ms",
+    "GET /paid-data?tier=report payment=true status=200 7713ms"
+  ],
+  "failures": 0
+}

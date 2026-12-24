@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-24T14:12:09.185Z",
+  "facilitator_url": "https://testnet.rail402.dev",
+  "stellar_kinds": [
+    {
+      "x402Version": 2,
+      "scheme": "exact",
+      "network": "stellar:testnet",
+      "extra": {
+        "areFeesSponsored": true
+      }
+    },
+    {
+      "x402Version": 2,
+      "scheme": "upto",
+      "network": "stellar:testnet",
+      "extra": {
+        "areFeesSponsored": true,
+        "facilitatorAddress": "GDFICVPV4RQXZHGUR7NEVJHDOIUMSH5J7OAGBSHFKYO2B7IFR2MV5NBN"
+      }
+    }
+  ],
+  "intent_id": "pubfac-1798121524768-basic",
+  "decision": "PAY",
+  "tx_hash": "c09e16ac2530137d83006aaf0eac24dab9dc9f4707095aa4ffb79d586dcb35b3",
+  "settlement": {
+    "success": true,
+    "payer": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO",
+    "transaction": "c09e16ac2530137d83006aaf0eac24dab9dc9f4707095aa4ffb79d586dcb35b3",
+    "network": "stellar:testnet"
+  },
+  "horizon_effects": [
+    {
+      "account": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO",
+      "type": "account_debited",
+      "amount": "0.0500000",
+      "asset_code": "USDC"
+    },
+    {
+      "account": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "type": "account_credited",
+      "amount": "0.0500000",
+      "asset_code": "USDC"
+    }
+  ]
+}

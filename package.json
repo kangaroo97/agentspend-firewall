@@ -1,0 +1,36 @@
+{
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0",
+    "@x402/core": "^2.35.0",
+    "@x402/express": "^2.35.0",
+    "@x402/fetch": "^2.35.0",
+    "@x402/stellar": "^2.35.0",
+    "express": "^5.3.0"
+  },
+  "name": "agentspend-vertical-slice",
+  "private": true,
+  "scripts": {
+    "setup": "node setup.mjs",
+    "gateway": "node gateway.mjs",
+    "signer-daemon": "node signer-daemon.mjs",
+    "provision:pin": "node provision-pin.mjs",
+    "live:day1": "node live-day1.mjs",
+    "live:day2": "node live-day2.mjs",
+    "paid-api": "node paid-api.mjs",
+    "test": "node test-day1.mjs && node test-day2.mjs && node test-p0.mjs",
+    "test:day1": "node test-day1.mjs",
+    "test:day2": "node test-day2.mjs",
+    "verify:receipts": "node verify-receipts.mjs receipts-bundle.json --horizon --anchor-tx c6d72a04c760dc3b90d0107e31880ecc4e297a75719f9e302f3e1f588c71993d --expected-key-id f3ab69c872db9632f92b2b0aa0eea827a72822ced8abd9a61f1316ebcf8f9d34 --expected-signer-key-id 4401c81df097ce4a79a4cd84330dea7fd6cb52a723689d38182b2c88f6acaa73 --payer GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO --from-ledger 6415900 --to-ledger 6417900",
+    "test:policy": "node test-day1.mjs",
+    "test:receipts": "node test-day2.mjs",
+    "test:p0": "node test-p0.mjs",
+    "agent": "node agent.mjs",
+    "agent:sandbox": "node --permission --allow-fs-read=./agent.mjs --allow-fs-read=./public.json --allow-fs-write=./receipts.json agent.mjs",
+    "attack:signer": "node attack-signer.mjs",
+    "horizon:snapshot": "node horizon-snapshot.mjs 6415900 6417900",
+    "live:proof": "node live-proof.mjs",
+    "demo:proof": "node live-proof.mjs"
+  },
+  "type": "module",
+  "version": "0.0.1"
+}

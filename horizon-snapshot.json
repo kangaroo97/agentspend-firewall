@@ -1,0 +1,209 @@
+{
+  "fetched_at": "2026-12-24T09:18:39.806Z",
+  "source": "https://horizon-testnet.stellar.org",
+  "network": "stellar:testnet",
+  "bundle_head_hash": "276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270",
+  "completeness_window": {
+    "from_ledger": 6415900,
+    "to_ledger": 6417900
+  },
+  "payments": [
+    {
+      "seq": 1,
+      "amount": "0.05",
+      "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "tx": {
+        "hash": "062de8edec1b8e391215cf93efc69be0be182f5353447b1d36830ac31a3c0940",
+        "ledger": 6416047,
+        "created_at": "2026-12-24T09:18:14Z",
+        "successful": true,
+        "source_account": "GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+        "fee_charged": "11598",
+        "memo_type": "none",
+        "operation_count": 1
+      },
+      "effects": [
+        {
+          "type": "account_debited",
+          "account": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO",
+          "asset_type": "credit_alphanum4",
+          "asset_code": "USDC",
+          "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+          "amount": "0.0500000",
+          "paging_token": "27556712034869249-1"
+        },
+        {
+          "type": "account_credited",
+          "account": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+          "asset_type": "credit_alphanum4",
+          "asset_code": "USDC",
+          "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+          "amount": "0.0500000",
+          "paging_token": "27556712034869249-2"
+        }
+      ]
+    },
+    {
+      "seq": 2,
+      "amount": "0.10",
+      "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "tx": {
+        "hash": "3ca15e6c42245ae9e998a7e167a8edc109e17dd658de67ad4c384cc78cd520df",
+        "ledger": 6416048,
+        "created_at": "2026-12-24T09:18:19Z",
+        "successful": true,
+        "source_account": "GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+        "fee_charged": "11598",
+        "memo_type": "none",
+        "operation_count": 1
+      },
+      "effects": [
+        {
+          "type": "account_debited",
+          "account": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO",
+          "asset_type": "credit_alphanum4",
+          "asset_code": "USDC",
+          "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+          "amount": "0.1000000",
+          "paging_token": "27556716330016769-1"
+        },
+        {
+          "type": "account_credited",
+          "account": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+          "asset_type": "credit_alphanum4",
+          "asset_code": "USDC",
+          "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+          "amount": "0.1000000",
+          "paging_token": "27556716330016769-2"
+        }
+      ]
+    },
+    {
+      "seq": 3,
+      "amount": "1.00",
+      "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "tx": {
+        "hash": "0dfe9a672f6ae1694f1144b8c11fd21917808b8d110ee752dfe76bdd4aff2892",
+        "ledger": 6416049,
+        "created_at": "2026-12-24T09:18:24Z",
+        "successful": true,
+        "source_account": "GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+        "fee_charged": "11598",
+        "memo_type": "none",
+        "operation_count": 1
+      },
+      "effects": [
+        {
+          "type": "account_debited",
+          "account": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO",
+          "asset_type": "credit_alphanum4",
+          "asset_code": "USDC",
+          "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+          "amount": "1.0000000",
+          "paging_token": "27556720624689153-1"
+        },
+        {
+          "type": "account_credited",
+          "account": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+          "asset_type": "credit_alphanum4",
+          "asset_code": "USDC",
+          "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+          "amount": "1.0000000",
+          "paging_token": "27556720624689153-2"
+        }
+      ]
+    }
+  ],
+  "anchor": {
+    "anchor_tx": "c6d72a04c760dc3b90d0107e31880ecc4e297a75719f9e302f3e1f588c71993d",
+    "ledger": 6416051,
+    "head_hash": "276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270",
+    "receipt_count": 9,
+    "source": "GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+    "network": "stellar:testnet",
+    "ts": "2026-12-24T09:18:33.986Z",
+    "tx": {
+      "hash": "c6d72a04c760dc3b90d0107e31880ecc4e297a75719f9e302f3e1f588c71993d",
+      "ledger": 6416051,
+      "created_at": "2026-12-24T09:18:34Z",
+      "successful": true,
+      "source_account": "GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+      "fee_charged": "100",
+      "memo_type": "hash",
+      "memo": "J2Fl2tvSxxAWizZ5LSgl1btxnISc7iXX1/tF1LprknA=",
+      "operation_count": 1
+    }
+  },
+  "accounts": {
+    "payer": {
+      "account_id": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO",
+      "sequence": "27462819754541058",
+      "last_modified_ledger": 6394227,
+      "balances": [
+        {
+          "balance": "18.0500000",
+          "limit": "922337203685.4775807",
+          "buying_liabilities": "0.0000000",
+          "selling_liabilities": "0.0000000",
+          "last_modified_ledger": 6416049,
+          "is_authorized": true,
+          "is_authorized_to_maintain_liabilities": true,
+          "asset_type": "credit_alphanum4",
+          "asset_code": "USDC",
+          "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5"
+        },
+        {
+          "balance": "19999.0552040",
+          "buying_liabilities": "0.0000000",
+          "selling_liabilities": "0.0000000",
+          "asset_type": "native"
+        }
+      ]
+    },
+    "recipient": {
+      "account_id": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "sequence": "27462824049508353",
+      "last_modified_ledger": 6394224,
+      "balances": [
+        {
+          "balance": "3.9500000",
+          "limit": "922337203685.4775807",
+          "buying_liabilities": "0.0000000",
+          "selling_liabilities": "0.0000000",
+          "last_modified_ledger": 6416049,
+          "is_authorized": true,
+          "is_authorized_to_maintain_liabilities": true,
+          "asset_type": "credit_alphanum4",
+          "asset_code": "USDC",
+          "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5"
+        },
+        {
+          "balance": "9999.9999900",
+          "buying_liabilities": "0.0000000",
+          "selling_liabilities": "0.0000000",
+          "asset_type": "native"
+        }
+      ]
+    }
+  },
+  "payer_usdc_debits_in_window": [
+    {
+      "tx_hash": "062de8edec1b8e391215cf93efc69be0be182f5353447b1d36830ac31a3c0940",
+      "ledger": 6416047,
+      "amount": "0.0500000",
+      "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5"
+    },
+    {
+      "tx_hash": "3ca15e6c42245ae9e998a7e167a8edc109e17dd658de67ad4c384cc78cd520df",
+      "ledger": 6416048,
+      "amount": "0.1000000",
+      "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5"
+    },
+    {
+      "tx_hash": "0dfe9a672f6ae1694f1144b8c11fd21917808b8d110ee752dfe76bdd4aff2892",
+      "ledger": 6416049,
+      "amount": "1.0000000",
+      "asset_issuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5"
+    }
+  ]
+}

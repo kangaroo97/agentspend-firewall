@@ -1,0 +1,16 @@
+node_modules/
+.secrets.json
+.facilitator.json
+.receipt-key.json
+.oz-key
+state*.json
+receipts*.jsonl
+*.log
+*.pid
+.DS_Store
+
+signer-state*.json
+receipts.json
+.signer-attestation-key.json
+
+agentspend-firewall-demo.mp4

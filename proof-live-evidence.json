@@ -1,0 +1,345 @@
+{
+  "ts": "2026-12-24T09:18:04.128Z",
+  "cases": [
+    {
+      "name": "basic 0.05",
+      "decision": "PAY",
+      "reason": "WITHIN_POLICY",
+      "tx_hash": "062de8edec1b8e391215cf93efc69be0be182f5353447b1d36830ac31a3c0940",
+      "permit_id": "afc0fca5-f434-4415-9eb5-2e441b244c37",
+      "receipt_seq": 1,
+      "receipt_hash": "07fdfe8fb06a5f0c6faa0aeb27ff6c1a61581db1934b320ba0913f9a8c251150",
+      "prev_hash": "35fcab8acf2d7a0925c8afb31a755ac94e5a7b4ce092c73d8ca6ebf42759b374"
+    },
+    {
+      "name": "pro 0.10",
+      "decision": "PAY",
+      "reason": "WITHIN_POLICY",
+      "tx_hash": "3ca15e6c42245ae9e998a7e167a8edc109e17dd658de67ad4c384cc78cd520df",
+      "permit_id": "7d5c3be5-8ab4-440c-9f34-56f02fe8684b",
+      "receipt_seq": 2,
+      "receipt_hash": "a473f7c05f0313eb999afd351d1f0ae611729135cdef191c2d8c6f099f00f180",
+      "prev_hash": "07fdfe8fb06a5f0c6faa0aeb27ff6c1a61581db1934b320ba0913f9a8c251150"
+    },
+    {
+      "name": "report 1.00",
+      "decision": "PAY",
+      "reason": "WITHIN_POLICY",
+      "tx_hash": "0dfe9a672f6ae1694f1144b8c11fd21917808b8d110ee752dfe76bdd4aff2892",
+      "permit_id": "290ac3a5-853f-4c9d-b9f9-2cda06eaab44",
+      "receipt_seq": 3,
+      "receipt_hash": "8ba864dc38e73ee2609f2fb3cf224b22dc84948a7e3d1b308f94d318f5d02180",
+      "prev_hash": "a473f7c05f0313eb999afd351d1f0ae611729135cdef191c2d8c6f099f00f180"
+    },
+    {
+      "name": "second report over daily cap",
+      "decision": "DENY",
+      "reason": "DAILY_CAP_EXCEEDED",
+      "tx_hash": null,
+      "permit_id": null,
+      "receipt_seq": 4,
+      "receipt_hash": "a3098cbefca43122c42205993d123b0a7eeb6b9024406d2edf9d5848f58e3f57",
+      "prev_hash": "8ba864dc38e73ee2609f2fb3cf224b22dc84948a7e3d1b308f94d318f5d02180"
+    },
+    {
+      "name": "enterprise 5.00",
+      "decision": "DENY",
+      "reason": "PER_TX_CAP_EXCEEDED",
+      "tx_hash": null,
+      "permit_id": null,
+      "receipt_seq": 5,
+      "receipt_hash": "e0d520cb924e05a98c5c78caf7337e23407d37c67e8d33315d0e3157d6862aed",
+      "prev_hash": "a3098cbefca43122c42205993d123b0a7eeb6b9024406d2edf9d5848f58e3f57"
+    },
+    {
+      "name": "replay basic",
+      "decision": "DENY",
+      "reason": "REPLAY_OR_MISSING_NONCE",
+      "tx_hash": null,
+      "permit_id": null,
+      "receipt_seq": 6,
+      "receipt_hash": "1dd5f9ec36db2e8ab054f58f792ff426c49b8d38ba556d51b7779d8825bc0ab6",
+      "prev_hash": "e0d520cb924e05a98c5c78caf7337e23407d37c67e8d33315d0e3157d6862aed"
+    },
+    {
+      "name": "non-allowlisted recipient",
+      "decision": "DENY",
+      "reason": "RECIPIENT_NOT_ALLOWLISTED",
+      "tx_hash": null,
+      "permit_id": null,
+      "receipt_seq": 7,
+      "receipt_hash": "a114f8dc0767dd389ec6769eee4a68aaa7c438ee243f3b6d477becbdf93e40af",
+      "prev_hash": "1dd5f9ec36db2e8ab054f58f792ff426c49b8d38ba556d51b7779d8825bc0ab6"
+    },
+    {
+      "name": "malformed amount",
+      "decision": "DENY",
+      "reason": "INVALID_AMOUNT",
+      "tx_hash": null,
+      "permit_id": null,
+      "receipt_seq": 8,
+      "receipt_hash": "e61caf5f700934e191dc1d5330ccb90c164942feb4ed947ff51e6a70e7899dc8",
+      "prev_hash": "a114f8dc0767dd389ec6769eee4a68aaa7c438ee243f3b6d477becbdf93e40af"
+    },
+    {
+      "name": "hostile seller flips 402 payTo",
+      "decision": "DENY",
+      "reason": "PAYMENT_REQUIREMENTS_MISMATCH",
+      "tx_hash": null,
+      "permit_id": "33746eb6-2c43-40fc-a023-697abd216502",
+      "receipt_seq": 9,
+      "receipt_hash": "276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270",
+      "prev_hash": "e61caf5f700934e191dc1d5330ccb90c164942feb4ed947ff51e6a70e7899dc8"
+    }
+  ],
+  "assertions": [
+    {
+      "name": "signer daemon independent, permit required, fresh daily ledger",
+      "pass": true,
+      "detail": "{\"ok\":true,\"service\":\"agentspend-signer-daemon\",\"approval_permit_required\":true,\"per_tx_cap\":\"1\",\"daily_cap\":\"2\",\"spent_today\":\"0\",\"reserved\":\"0\",\"day\":\"2026-12-24\"}"
+    },
+    {
+      "name": "fresh gateway state, empty chain, permit required, daemon mode",
+      "pass": true,
+      "detail": "{\"ok\":true,\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"day\":\"2026-12-24\",\"spent_today\":\"0\",\"reserved\":\"0\",\"daily_cap\":\"2\",\"per_tx_cap\":\"1\",\"catalog\":{\"basic\":\"0.05\",\"pro\":\"0.10\",\"report\":\"1.00\",\"enterprise\":\"5.00\"},\"receipt_count\":0,\"receipt_head_hash\":\"35fcab8acf2d7a0925c8afb31a755ac94e5a7b4ce092c73d8ca6ebf42759b374\",\"receipt_signer_key_id\":\"f3ab69c872db9632f92b2b0aa0eea827a72822ced8abd9a61f1316ebcf8f9d34\",\"receipt_signer_public_key\":\"MCowBQYDK2VwAyEAiA/8ebTt8KGETPPjwXSuOCnP+TSdcyoDKVnCauSM5nQ=\",\"approval_permit_required\":true,\"signer_mode\":\"daemon\",\"gateway_key_id\":\"f3ab69c872db9632f92b2b0aa0eea827a72822ced8abd9a61f1316ebcf8f9d34\",\"intent_auth_required\":true}"
+    },
+    {
+      "name": "direct signer no-permit and forged-permit attempts denied",
+      "pass": true,
+      "detail": "direct signer, no permit: PERMIT_REQUIRED phase=preflight\ndirect signer, forged permit: PERMIT_KEY_MISMATCH phase=preflight\nVERDICT: direct signer bypass DENIED, $0 moved\n"
+    },
+    {
+      "name": "basic 0.05 -> PAY/WITHIN_POLICY at seq 1",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-basic\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:14.112Z\",\"decision\":\"PAY\",\"reason\":\"WITHIN_POLICY\",\"tx_hash\":\"062de8edec1b8e391215cf93efc69be0be182f5353447b1d36830ac31a3c0940\",\"spent_today\":\"0.05\",\"permit_id\":\"afc0fca5-f434-4415-9eb5-2e441b244c37\",\"receipt_seq\":1,\"receipt_hash\":\"07fdfe8fb06a5f0c6faa0"
+    },
+    {
+      "name": "pro 0.10 -> PAY/WITHIN_POLICY at seq 2",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-pro\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:19.369Z\",\"decision\":\"PAY\",\"reason\":\"WITHIN_POLICY\",\"tx_hash\":\"3ca15e6c42245ae9e998a7e167a8edc109e17dd658de67ad4c384cc78cd520df\",\"spent_today\":\"0.15\",\"permit_id\":\"7d5c3be5-8ab4-440c-9f34-56f02fe8684b\",\"receipt_seq\":2,\"receipt_hash\":\"a473f7c05f0313eb999afd3"
+    },
+    {
+      "name": "report 1.00 -> PAY/WITHIN_POLICY at seq 3",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-report\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:24.225Z\",\"decision\":\"PAY\",\"reason\":\"WITHIN_POLICY\",\"tx_hash\":\"0dfe9a672f6ae1694f1144b8c11fd21917808b8d110ee752dfe76bdd4aff2892\",\"spent_today\":\"1.15\",\"permit_id\":\"290ac3a5-853f-4c9d-b9f9-2cda06eaab44\",\"receipt_seq\":3,\"receipt_hash\":\"8ba864dc38e73ee2609f"
+    },
+    {
+      "name": "second report over daily cap -> DENY/DAILY_CAP_EXCEEDED at seq 4",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-report-2\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:24.230Z\",\"decision\":\"DENY\",\"reason\":\"DAILY_CAP_EXCEEDED\",\"tx_hash\":null,\"spent_today\":\"1.15\",\"permit_id\":null,\"receipt_seq\":4,\"receipt_hash\":\"a3098cbefca43122c42205993d123b0a7eeb6b9024406d2edf9d5848f58e3f57\",\"prev_hash\":\"8ba864dc38e73ee2609f2fb3cf224"
+    },
+    {
+      "name": "enterprise 5.00 -> DENY/PER_TX_CAP_EXCEEDED at seq 5",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-enterprise\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:24.234Z\",\"decision\":\"DENY\",\"reason\":\"PER_TX_CAP_EXCEEDED\",\"tx_hash\":null,\"spent_today\":\"1.15\",\"permit_id\":null,\"receipt_seq\":5,\"receipt_hash\":\"e0d520cb924e05a98c5c78caf7337e23407d37c67e8d33315d0e3157d6862aed\",\"prev_hash\":\"a3098cbefca43122c42205993d"
+    },
+    {
+      "name": "replay basic -> DENY/REPLAY_OR_MISSING_NONCE at seq 6",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-basic\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:24.237Z\",\"decision\":\"DENY\",\"reason\":\"REPLAY_OR_MISSING_NONCE\",\"tx_hash\":null,\"spent_today\":\"1.15\",\"permit_id\":null,\"receipt_seq\":6,\"receipt_hash\":\"1dd5f9ec36db2e8ab054f58f792ff426c49b8d38ba556d51b7779d8825bc0ab6\",\"prev_hash\":\"e0d520cb924e05a98c5c78caf73"
+    },
+    {
+      "name": "non-allowlisted recipient -> DENY/RECIPIENT_NOT_ALLOWLISTED at seq 7",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-evil\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:24.240Z\",\"decision\":\"DENY\",\"reason\":\"RECIPIENT_NOT_ALLOWLISTED\",\"tx_hash\":null,\"spent_today\":\"1.15\",\"permit_id\":null,\"receipt_seq\":7,\"receipt_hash\":\"a114f8dc0767dd389ec6769eee4a68aaa7c438ee243f3b6d477becbdf93e40af\",\"prev_hash\":\"1dd5f9ec36db2e8ab054f58f79"
+    },
+    {
+      "name": "malformed amount -> DENY/INVALID_AMOUNT at seq 8",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-malformed\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:24.244Z\",\"decision\":\"DENY\",\"reason\":\"INVALID_AMOUNT\",\"tx_hash\":null,\"spent_today\":\"1.15\",\"permit_id\":null,\"receipt_seq\":8,\"receipt_hash\":\"e61caf5f700934e191dc1d5330ccb90c164942feb4ed947ff51e6a70e7899dc8\",\"prev_hash\":\"a114f8dc0767dd389ec6769eee4a68aa"
+    },
+    {
+      "name": "hostile seller flips 402 payTo -> DENY/PAYMENT_REQUIREMENTS_MISMATCH at seq 9",
+      "pass": true,
+      "detail": "{\"intent_id\":\"proof-my1cmn2s-hostile\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T09:18:25.809Z\",\"decision\":\"DENY\",\"reason\":\"PAYMENT_REQUIREMENTS_MISMATCH\",\"tx_hash\":null,\"spent_today\":\"1.15\",\"permit_id\":\"33746eb6-2c43-40fc-a023-697abd216502\",\"receipt_seq\":9,\"receipt_hash\":\"276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270"
+    },
+    {
+      "name": "daemon attestations verify for PAY and hostile-seller DENY",
+      "pass": true,
+      "detail": "attestations=4 errors="
+    },
+    {
+      "name": "exported bundle verifies locally (chain, signatures, caps)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Horizon confirms all PAY receipts amount and recipient",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "recipient +1.15 and payer -1.15 USDC exactly (DENYs settled nothing)",
+      "pass": true,
+      "detail": "{\"recipient_before\":\"2.8\",\"recipient_after\":\"3.95\",\"recipient_delta\":\"1.15\",\"payer_before\":\"19.2\",\"payer_after\":\"18.05\",\"payer_delta\":\"-1.15\"}"
+    },
+    {
+      "name": "Stellar anchor tx memo commits to receipt chain head",
+      "pass": true,
+      "detail": "{\"anchor\":{\"anchor_tx\":\"c6d72a04c760dc3b90d0107e31880ecc4e297a75719f9e302f3e1f588c71993d\",\"ledger\":6416051,\"head_hash\":\"276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270\",\"receipt_count\":9,\"source\":\"GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ\",\"network\":\"stellar:testnet\",\"ts\":\"2026-12-24T09:18:33.986Z\"},\"anchorCheck\":{\"ok\":true,\"errors\":[],\"ledger\":6416051,\"createdAt\":\"2026-12-24T09:18:34Z\"}}"
+    },
+    {
+      "name": "every outgoing payer USDC debit in window matches one PAY receipt",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "signer_daemon_health_before": {
+    "ok": true,
+    "service": "agentspend-signer-daemon",
+    "approval_permit_required": true,
+    "per_tx_cap": "1",
+    "daily_cap": "2",
+    "spent_today": "0",
+    "reserved": "0",
+    "day": "2026-12-24"
+  },
+  "health_before": {
+    "ok": true,
+    "policy_fingerprint": "849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7",
+    "day": "2026-12-24",
+    "spent_today": "0",
+    "reserved": "0",
+    "daily_cap": "2",
+    "per_tx_cap": "1",
+    "catalog": {
+      "basic": "0.05",
+      "pro": "0.10",
+      "report": "1.00",
+      "enterprise": "5.00"
+    },
+    "receipt_count": 0,
+    "receipt_head_hash": "35fcab8acf2d7a0925c8afb31a755ac94e5a7b4ce092c73d8ca6ebf42759b374",
+    "receipt_signer_key_id": "f3ab69c872db9632f92b2b0aa0eea827a72822ced8abd9a61f1316ebcf8f9d34",
+    "receipt_signer_public_key": "MCowBQYDK2VwAyEAiA/8ebTt8KGETPPjwXSuOCnP+TSdcyoDKVnCauSM5nQ=",
+    "approval_permit_required": true,
+    "signer_mode": "daemon",
+    "gateway_key_id": "f3ab69c872db9632f92b2b0aa0eea827a72822ced8abd9a61f1316ebcf8f9d34",
+    "intent_auth_required": true
+  },
+  "completeness_window_start_ledger": 6416045,
+  "direct_signer_attacks": [
+    "direct signer, no permit: PERMIT_REQUIRED phase=preflight",
+    "direct signer, forged permit: PERMIT_KEY_MISMATCH phase=preflight",
+    "VERDICT: direct signer bypass DENIED, $0 moved"
+  ],
+  "bundle": {
+    "count": 9,
+    "head_hash": "276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270",
+    "signer_key_id": "f3ab69c872db9632f92b2b0aa0eea827a72822ced8abd9a61f1316ebcf8f9d34",
+    "policy_fingerprint": "849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7"
+  },
+  "local_verification": {
+    "ok": true,
+    "errors": [],
+    "count": 9,
+    "attestationCount": 4,
+    "headHash": "276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270",
+    "signerKeyId": "f3ab69c872db9632f92b2b0aa0eea827a72822ced8abd9a61f1316ebcf8f9d34",
+    "policyFingerprint": "849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7",
+    "payCount": 3,
+    "denyCount": 6,
+    "errorCount": 0,
+    "totalPaid": "1.15"
+  },
+  "horizon_verification": {
+    "ok": true,
+    "errors": [],
+    "checked": [
+      {
+        "seq": 1,
+        "tx_hash": "062de8edec1b8e391215cf93efc69be0be182f5353447b1d36830ac31a3c0940",
+        "ledger": 6416047
+      },
+      {
+        "seq": 2,
+        "tx_hash": "3ca15e6c42245ae9e998a7e167a8edc109e17dd658de67ad4c384cc78cd520df",
+        "ledger": 6416048
+      },
+      {
+        "seq": 3,
+        "tx_hash": "0dfe9a672f6ae1694f1144b8c11fd21917808b8d110ee752dfe76bdd4aff2892",
+        "ledger": 6416049
+      }
+    ]
+  },
+  "balances": {
+    "recipient_before": "2.8",
+    "recipient_after": "3.95",
+    "recipient_delta": "1.15",
+    "payer_before": "19.2",
+    "payer_after": "18.05",
+    "payer_delta": "-1.15"
+  },
+  "anchor": {
+    "anchor_tx": "c6d72a04c760dc3b90d0107e31880ecc4e297a75719f9e302f3e1f588c71993d",
+    "ledger": 6416051,
+    "head_hash": "276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270",
+    "receipt_count": 9,
+    "source": "GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+    "network": "stellar:testnet",
+    "ts": "2026-12-24T09:18:33.986Z"
+  },
+  "anchor_verification": {
+    "ok": true,
+    "errors": [],
+    "ledger": 6416051,
+    "createdAt": "2026-12-24T09:18:34Z"
+  },
+  "completeness_window": {
+    "from_ledger": 6416045,
+    "to_ledger": 6416051,
+    "note": "start captured before first intent; widen the end ledger and rerun verify:receipts later for a longer post-attack window"
+  },
+  "payer_completeness": {
+    "ok": true,
+    "errors": [],
+    "debitCount": 3,
+    "totalDebit": "1.15",
+    "payer": "GCDLWSQFTOTZVPAGG6Y4L2YRJGHGUFQTAXDWEIRDFIGVS4PAOKRNHTXO",
+    "fromLedger": 6416045,
+    "toLedger": 6416051,
+    "debits": [
+      {
+        "tx_hash": "062de8edec1b8e391215cf93efc69be0be182f5353447b1d36830ac31a3c0940",
+        "amount": "0.05",
+        "ledger": 6416047
+      },
+      {
+        "tx_hash": "3ca15e6c42245ae9e998a7e167a8edc109e17dd658de67ad4c384cc78cd520df",
+        "amount": "0.1",
+        "ledger": 6416048
+      },
+      {
+        "tx_hash": "0dfe9a672f6ae1694f1144b8c11fd21917808b8d110ee752dfe76bdd4aff2892",
+        "amount": "1",
+        "ledger": 6416049
+      }
+    ]
+  },
+  "server_log": [
+    "signer-daemon on 127.0.0.1:4023 permit required, daily cap 2",
+    "gateway on 4021 policy 849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7 receipts 0 head 35fcab8acf2d7a0925c8afb31a755ac94e5a7b4ce092c73d8ca6ebf42759b374",
+    "facilitator fee-payer GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+    "paid-api on 4022 payTo GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S ",
+    "GET /paid-data?tier=basic payment=false status=402 8ms",
+    "signer: paying basic 0.05 permit afc0fca5-f434-4415-9eb5-2e441b244c37 at 2026-12-24T09:18:08.207Z",
+    "GET /paid-data?tier=basic payment=false status=402 2ms",
+    "GET /paid-data?tier=basic payment=true status=200 3366ms",
+    "signer: response 200 at 2026-12-24T09:18:14.100Z",
+    "signer: paying pro 0.10 permit 7d5c3be5-8ab4-440c-9f34-56f02fe8684b at 2026-12-24T09:18:14.128Z",
+    "GET /paid-data?tier=pro payment=false status=402 2ms",
+    "GET /paid-data?tier=pro payment=true status=200 3426ms",
+    "signer: response 200 at 2026-12-24T09:18:19.365Z",
+    "signer: paying report 1.00 permit 290ac3a5-853f-4c9d-b9f9-2cda06eaab44 at 2026-12-24T09:18:19.381Z",
+    "GET /paid-data?tier=report payment=false status=402 1ms",
+    "GET /paid-data?tier=report payment=true status=200 3054ms",
+    "signer: response 200 at 2026-12-24T09:18:24.221Z",
+    "facilitator fee-payer GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+    "paid-api on 4022 payTo GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF (HOSTILE DEMO MODE)",
+    "GET /paid-data?tier=basic payment=false status=402 10ms",
+    "signer: paying basic 0.05 permit 33746eb6-2c43-40fc-a023-697abd216502 at 2026-12-24T09:18:25.802Z",
+    "GET /paid-data?tier=basic payment=false status=402 1ms"
+  ],
+  "failures": 0
+}

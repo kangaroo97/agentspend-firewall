@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-24T14:00:27.891Z",
+  "network": "stellar:testnet",
+  "isolation": {
+    "signer_user": "agentspend-signer",
+    "gateway_user": "agentspend-gateway",
+    "signer_dir_mode": "0700",
+    "secret_modes": "0600",
+    "eacces": {
+      "payer_secret": {
+        "exit": 1,
+        "denied": true
+      },
+      "attestation_key": {
+        "exit": 1,
+        "denied": true
+      },
+      "signer_policy": {
+        "exit": 1,
+        "denied": true
+      },
+      "policy_write": {
+        "exit": 2,
+        "denied": true
+      },
+      "signer_ledger": {
+        "exit": 1,
+        "denied": true
+      }
+    },
+    "basic_pay_tx": "562bfdd12dfc6a49512fe85d483e574bceca3b7d3c4f213ca317159515cd7e6b",
+    "basic_attestation_key_id": "4401c81df097ce4a79a4cd84330dea7fd6cb52a723689d38182b2c88f6acaa73"
+  },
+  "stolen_gateway_key_signer_cap": {
+    "pay_txs": [
+      "ed7e5843c6f29da93c6ac705c3d7eb69e9d9953f4e70a62a45b03e2cdf2f1eae",
+      "b6da00fbdd0bef18c502790f086e50cb30fe720a702328a04b0e1561b366bb88"
+    ],
+    "third_refusal": {
+      "version": 1,
+      "permit_id": "080a461e-d082-4a79-8601-66bd22bac171",
+      "intent_id": "p04-1798120823971-cap-3",
+      "intent_hash": "06a78e648548eea096a8b395bf58328800129f1e7b63dd83632026ff843d5603",
+      "amount": "1.00",
+      "resource": "report",
+      "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "decision": "DENY",
+      "reason": "SIGNER_DAILY_CAP_EXCEEDED",
+      "tx_hash": null,
+      "ts": "2026-12-24T14:00:23.976Z",
+      "signer_attestation_key_id": "4401c81df097ce4a79a4cd84330dea7fd6cb52a723689d38182b2c88f6acaa73",
+      "signature": "Oh5BVD//Py9WGhBwBFT657XZOxzthH6v9JeaRoDv5seqKez/5fUXGDxi6IlAXgBpMSe9BSt7s3WN/Zh9HLz3Ag=="
+    }
+  },
+  "hostile_price_flip": {
+    "refusal": {
+      "version": 1,
+      "permit_id": "58e98134-7ff0-4fcd-a266-348e858c0fd3",
+      "intent_id": "p04-1798120827002-price-flip",
+      "intent_hash": "c1919793f5f87caab6175d959e82887632bc9583e2b084f7688c05f2dbaee122",
+      "amount": "0.05",
+      "resource": "basic",
+      "recipient": "GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S",
+      "decision": "DENY",
+      "reason": "PAYMENT_REQUIREMENTS_MISMATCH",
+      "tx_hash": null,
+      "ts": "2026-12-24T14:00:27.888Z",
+      "signer_attestation_key_id": "4401c81df097ce4a79a4cd84330dea7fd6cb52a723689d38182b2c88f6acaa73",
+      "signature": "wK/7C22F3PVkcNmij+f3AhUXB9DIJHejZlvt9L6H90KqU2/dALKEyhU7VPxsbMmidjftmieOeseISnpKWYU2CQ=="
+    }
+  },
+  "assertions": [
+    {
+      "name": "gateway user cannot read payer_secret (EACCES)",
+      "pass": true,
+      "detail": "exit=1"
+    },
+    {
+      "name": "gateway user cannot read attestation_key (EACCES)",
+      "pass": true,
+      "detail": "exit=1"
+    },
+    {
+      "name": "gateway user cannot read signer_policy (EACCES)",
+      "pass": true,
+      "detail": "exit=1"
+    },
+    {
+      "name": "gateway user cannot write signer policy (EACCES)",
+      "pass": true,
+      "detail": "exit=2"
+    },
+    {
+      "name": "isolated daemon health: permit required, fresh ledger",
+      "pass": true,
+      "detail": "{\"ok\":true,\"service\":\"agentspend-signer-daemon\",\"approval_permit_required\":true,\"per_tx_cap\":\"1\",\"daily_cap\":\"2\",\"spent_today\":\"0\",\"reserved\":\"0\",\"day\":\"2026-12-24\"}"
+    },
+    {
+      "name": "gateway user cannot read signer ledger (EACCES)",
+      "pass": true,
+      "detail": "exit=1"
+    },
+    {
+      "name": "basic $0.05 PAY through isolated daemon with attestation",
+      "pass": true,
+      "detail": "tx=562bfdd12dfc6a49512fe85d483e574bceca3b7d3c4f213ca317159515cd7e6b body={\"intent_id\":\"p04-1798120794061-isolation-basic\",\"policy_fingerprint\":\"849b0c89d69943d4aad7a4df90407dbc4b5e3fc11a8705d8ca03730e5b3ed2f7\",\"ts\":\"2026-12-24T14:00:04.184Z\",\"decision\":\"PAY\",\"reason\":\"WITHIN_POLICY\",\"tx_hash\":\"562bfdd12dfc6a49512fe85d483e574bceca3b7d3c4f213ca317159515cd7e6b\",\"spent_today"
+    },
+    {
+      "name": "stolen-key direct permits: first two $1.00 PAY",
+      "pass": true,
+      "detail": "tx1=ed7e5843c6f29da93c6ac705c3d7eb69e9d9953f4e70a62a45b03e2cdf2f1eae tx2=b6da00fbdd0bef18c502790f086e50cb30fe720a702328a04b0e1561b366bb88"
+    },
+    {
+      "name": "third $1.00 refused by signer ledger itself, attested",
+      "pass": true,
+      "detail": "{\"version\":1,\"permit_id\":\"080a461e-d082-4a79-8601-66bd22bac171\",\"intent_id\":\"p04-1798120823971-cap-3\",\"intent_hash\":\"06a78e648548eea096a8b395bf58328800129f1e7b63dd83632026ff843d5603\",\"amount\":\"1.00\",\"resource\":\"report\",\"recipient\":\"GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S\",\"decision\":\"DENY\",\"reason\":\"SIGNER_DAILY_CAP_EXCEEDED\",\"tx_hash\":null,\"ts\":\"2026-12-24T14:00:23.976Z\",\"signer_"
+    },
+    {
+      "name": "hostile seller price flip $0.05 to $0.50 DENY attested, $0 moved",
+      "pass": true,
+      "detail": "{\"version\":1,\"permit_id\":\"58e98134-7ff0-4fcd-a266-348e858c0fd3\",\"intent_id\":\"p04-1798120827002-price-flip\",\"intent_hash\":\"c1919793f5f87caab6175d959e82887632bc9583e2b084f7688c05f2dbaee122\",\"amount\":\"0.05\",\"resource\":\"basic\",\"recipient\":\"GD4EAJ6YHFTDZJVFTC52J33HR2OAGTWENKPZ53C5TB25IFRWF4ZHKQ4S\",\"decision\":\"DENY\",\"reason\":\"PAYMENT_REQUIREMENTS_MISMATCH\",\"tx_hash\":null,\"ts\":\"2026-12-24T14:00:27.888Z\","
+    }
+  ]
+}

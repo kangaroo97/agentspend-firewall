@@ -1,0 +1,9 @@
+{
+  "anchor_tx": "c6d72a04c760dc3b90d0107e31880ecc4e297a75719f9e302f3e1f588c71993d",
+  "ledger": 6416051,
+  "head_hash": "276165dadbd2c710168b36792d2825d5bb719c849cee25d7d7fb45d4ba6b9270",
+  "receipt_count": 9,
+  "source": "GDXBN3XA55HWPD53CNFMMQKFWBFFT3HQ7ZUJ3DYD4BQOWMNE57BIOIIZ",
+  "network": "stellar:testnet",
+  "ts": "2026-12-24T09:18:33.986Z"
+}
