@@ -2,6 +2,8 @@
 
 **Agent tried to spend $5.00. Firewall stopped it.**
 
+Demo video (108 seconds): https://youtu.be/IJuhF8LKdh8
+
 AgentSpend Firewall is for developers and platforms that let AI agents buy
 paid API data, for example a research agent buying market-data feeds. The
 API seller publishes priced resources and one payout account. The agent
